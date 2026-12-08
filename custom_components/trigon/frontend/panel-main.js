@@ -102,7 +102,7 @@ const EN_MONSTER = [
 ];
 const EN_DELER = [["fingeravtrykk", "fingerprint"], ["utenfor rom", "outside rooms"], ["(brukes i entitetene)", "(used in entity IDs)"],
   [" · valgt: ", " · selected: "], ["referanse", "reference"], [" m over gulv)", " m above floor)"], ["Ikke hjemme", "Not home"],
-  [" · trykk på en person for detaljer", " · tap a person for details"]];
+  ["· trykk på en person for detaljer", "· tap a person for details"]];
 
 
 // TriGON-merket (samme design som brand/icon.png)
