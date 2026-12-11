@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.5
+
+- Persons card: «tap a person for details» is now translated when Home Assistant is in English (thanks @override80, #1).
+
 ## 0.9.4
 
 - Floor attenuation per proxy: calibration now also fits the extra loss through a floor slab (shown as «Floor dB»), and distances to proxies on other floors are corrected when each floor is tested. Fixes rooms above/below each other (e.g. a bedroom over the garage) being mixed up.
